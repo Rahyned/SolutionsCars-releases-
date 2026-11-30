@@ -1,6 +1,6 @@
 {
-  "version": "2.3.32",
-  "url": "https://github.com/Rahyned/SolutionsCars-releases-/releases/download/v2.3.32/SolutionsCars_Setup_2.3.32.exe",
-  "sha256": "e0d9b4a53f50a237767319a13a23c965cb899e178f37624afa523713c162addb",
-  "notas": ""
+  "version": "2.4.0",
+  "url": "https://github.com/Rahyned/SolutionsCars-releases-/releases/download/v2.4.0/SolutionsCars_Setup_2.4.0.exe",
+  "sha256": "6dfbdc6d26fdbaa00bd626893af59e1c340278bb705bb495d2756caa6134b476",
+  "notas": "Planillas por proveedor tipo Excel, horarios de proveedores, códigos de barras, mejoras en Caja, Inventario, Recepción y Vencimientos. Antes de actualizar se hace una copia de seguridad."
 }
